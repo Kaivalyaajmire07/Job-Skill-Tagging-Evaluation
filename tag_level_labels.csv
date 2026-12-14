@@ -1,0 +1,227 @@
+jd_id,title,model_tag,normalized_skill,label,skill_type,reason
+JD001,Data Analyst Intern,Statistics,Statistics,correct,required,Explicitly stated required skill.
+JD001,Data Analyst Intern,Microsoft Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD001,Data Analyst Intern,Python,Python,correct,required,Explicitly stated required skill.
+JD001,Data Analyst Intern,Teamwork,,wrong,,Not in approved skill list.
+JD002,Frontend Developer Intern,TypeScript,TypeScript,correct,required,Explicitly stated required skill.
+JD002,Frontend Developer Intern,JavaScript,JavaScript,correct,required,Explicitly stated required skill.
+JD002,Frontend Developer Intern,CSS,CSS,correct,required,Explicitly stated required skill.
+JD002,Frontend Developer Intern,,React,missing,required,Required skill absent from model tags.
+JD003,Backend Developer Intern,REST APIs,REST APIs,correct,required,Explicitly stated required skill.
+JD003,Backend Developer Intern,PostgreSQL,PostgreSQL,correct,required,Explicitly stated required skill.
+JD003,Backend Developer Intern,Node,Node.js,correct,required,Explicitly stated required skill.
+JD003,Backend Developer Intern,Docker,Docker,correct,required,Explicitly stated required skill.
+JD003,Backend Developer Intern,Leadership,,wrong,,Not in approved skill list.
+JD003,Backend Developer Intern,,Git,missing,required,Required skill absent from model tags.
+JD004,Content Writer Intern,SEO,SEO,correct,optional,Explicitly stated optional skill.
+JD004,Content Writer Intern,WordPress,WordPress,correct,required,Explicitly stated required skill.
+JD004,Content Writer Intern,Research,Research,correct,required,Explicitly stated required skill.
+JD004,Content Writer Intern,Content Writing,Content Writing,correct,required,Explicitly stated required skill.
+JD004,Content Writer Intern,SAP,SAP,wrong,,Not supported by this job description.
+JD005,Marketing Intern,Email Marketing,Email Marketing,correct,required,Explicitly stated required skill.
+JD005,Marketing Intern,Google Analytics,Google Analytics,correct,required,Explicitly stated required skill.
+JD005,Marketing Intern,Canva,Canva,correct,required,Explicitly stated required skill.
+JD005,Marketing Intern,Copywriting,Copywriting,correct,required,Explicitly stated required skill.
+JD005,Marketing Intern,Social Media Marketing,Social Media Marketing,correct,optional,Explicitly stated optional skill.
+JD005,Marketing Intern,Machine Learning,Machine Learning,wrong,,Not supported by this job description.
+JD006,UI/UX Design Intern,Design Systems,Design Systems,correct,required,Explicitly stated required skill.
+JD006,UI/UX Design Intern,User Research,User Research,correct,required,Explicitly stated required skill.
+JD006,UI/UX Design Intern,Wireframing,Wireframing,correct,required,Explicitly stated required skill.
+JD006,UI/UX Design Intern,Figma,Figma,correct,required,Explicitly stated required skill.
+JD007,Finance Intern,Financial Modeling,Financial Modelling,correct,required,Explicitly stated required skill.
+JD007,Finance Intern,Accounting,Accounting,correct,required,Explicitly stated required skill.
+JD007,Finance Intern,Microsoft Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD007,Finance Intern,GST,GST,correct,required,Explicitly stated required skill.
+JD007,Finance Intern,Kubernetes,Kubernetes,wrong,,Not supported by this job description.
+JD008,Machine Learning Intern,Python,Python,correct,required,Explicitly stated required skill.
+JD008,Machine Learning Intern,Statistics,Statistics,correct,required,Explicitly stated required skill.
+JD008,Machine Learning Intern,SQL,SQL,correct,required,Explicitly stated required skill.
+JD008,Machine Learning Intern,PyTorch,PyTorch,correct,required,Explicitly stated required skill.
+JD008,Machine Learning Intern,Time Management,,wrong,,Not in approved skill list.
+JD008,Machine Learning Intern,,Machine Learning,missing,required,Required skill absent from model tags.
+JD009,Customer Support Intern,Zendesk,Zendesk,correct,optional,Explicitly stated optional skill.
+JD009,Customer Support Intern,Customer Support,Customer Support,correct,required,Explicitly stated required skill.
+JD009,Customer Support Intern,Written English,Written English,correct,required,Explicitly stated required skill.
+JD009,Customer Support Intern,,Microsoft Excel,missing,required,Required skill absent from model tags.
+JD010,HR Intern,Recruiting,Recruiting,correct,required,Explicitly stated required skill.
+JD010,HR Intern,,HR Operations,missing,required,Required skill absent from model tags.
+JD010,HR Intern,,Interviewing,missing,required,Required skill absent from model tags.
+JD011,Data Analyst Intern,SQL,SQL,correct,required,Explicitly stated required skill.
+JD011,Data Analyst Intern,Power BI,Power BI,correct,required,Explicitly stated required skill.
+JD011,Data Analyst Intern,Data Cleaning,Data Cleaning,correct,required,Explicitly stated required skill.
+JD011,Data Analyst Intern,Python,Python,correct,optional,Explicitly stated optional skill.
+JD011,Data Analyst Intern,Tableau,Tableau,correct,required,Explicitly stated required skill.
+JD011,Data Analyst Intern,Microsoft Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD011,Data Analyst Intern,Leadership,,wrong,,Not in approved skill list.
+JD012,Frontend Developer Intern,TypeScript,TypeScript,correct,required,Explicitly stated required skill.
+JD012,Frontend Developer Intern,CSS,CSS,correct,required,Explicitly stated required skill.
+JD012,Frontend Developer Intern,Git,Git,correct,required,Explicitly stated required skill.
+JD012,Frontend Developer Intern,Kubernetes,Kubernetes,wrong,,Not supported by this job description.
+JD013,Backend Developer Intern,Python,Python,correct,required,Explicitly stated required skill.
+JD013,Backend Developer Intern,Node,Node.js,correct,required,Explicitly stated required skill.
+JD013,Backend Developer Intern,Problem Solving,,wrong,,Not in approved skill list.
+JD013,Backend Developer Intern,,PostgreSQL,missing,required,Required skill absent from model tags.
+JD014,Content Writer Intern,Research,Research,correct,required,Explicitly stated required skill.
+JD014,Content Writer Intern,SEO,SEO,correct,required,Explicitly stated required skill.
+JD014,Content Writer Intern,,Content Writing,missing,required,Required skill absent from model tags.
+JD015,Marketing Intern,Email Marketing,Email Marketing,correct,required,Explicitly stated required skill.
+JD015,Marketing Intern,Copywriting,Copywriting,correct,required,Explicitly stated required skill.
+JD015,Marketing Intern,Google Analytics,Google Analytics,correct,required,Explicitly stated required skill.
+JD015,Marketing Intern,Leadership,,wrong,,Not in approved skill list.
+JD015,Marketing Intern,,Canva,missing,required,Required skill absent from model tags.
+JD016,UI/UX Design Intern,Prototyping,Prototyping,correct,required,Explicitly stated required skill.
+JD016,UI/UX Design Intern,Design Systems,Design Systems,correct,required,Explicitly stated required skill.
+JD016,UI/UX Design Intern,,Figma,missing,required,Required skill absent from model tags.
+JD017,Finance Intern,Tally,Tally,correct,required,Explicitly stated required skill.
+JD017,Finance Intern,Accounting,Accounting,correct,required,Explicitly stated required skill.
+JD017,Finance Intern,Financial Modeling,Financial Modelling,correct,required,Explicitly stated required skill.
+JD018,Machine Learning Intern,Pandas,Pandas,correct,required,Explicitly stated required skill.
+JD018,Machine Learning Intern,SQL,SQL,correct,required,Explicitly stated required skill.
+JD018,Machine Learning Intern,Machine Learning,Machine Learning,correct,required,Explicitly stated required skill.
+JD018,Machine Learning Intern,PyTorch,PyTorch,correct,required,Explicitly stated required skill.
+JD018,Machine Learning Intern,Blockchain,Blockchain,wrong,,Not supported by this job description.
+JD019,Customer Support Intern,Microsoft Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD019,Customer Support Intern,Customer Support,Customer Support,correct,required,Explicitly stated required skill.
+JD019,Customer Support Intern,Teamwork,,wrong,,Not in approved skill list.
+JD019,Customer Support Intern,,Written English,missing,required,Required skill absent from model tags.
+JD020,HR Intern,Recruiting,Recruiting,correct,required,Explicitly stated required skill.
+JD020,HR Intern,Interviewing,Interviewing,correct,required,Explicitly stated required skill.
+JD020,HR Intern,Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD021,Data Analyst Intern,Tableau,Tableau,correct,required,Explicitly stated required skill.
+JD021,Data Analyst Intern,Data Cleaning,Data Cleaning,correct,required,Explicitly stated required skill.
+JD021,Data Analyst Intern,SQL,SQL,correct,required,Explicitly stated required skill.
+JD021,Data Analyst Intern,Statistics,Statistics,correct,required,Explicitly stated required skill.
+JD022,Frontend Developer Intern,Git,Git,correct,optional,Explicitly stated optional skill.
+JD022,Frontend Developer Intern,React,React,correct,required,Explicitly stated required skill.
+JD022,Frontend Developer Intern,CSS,CSS,correct,required,Explicitly stated required skill.
+JD022,Frontend Developer Intern,TypeScript,TypeScript,correct,required,Explicitly stated required skill.
+JD022,Frontend Developer Intern,JS,JavaScript,correct,required,Explicitly stated required skill.
+JD022,Frontend Developer Intern,,HTML,missing,required,Required skill absent from model tags.
+JD023,Backend Developer Intern,Node,Node.js,correct,required,Explicitly stated required skill.
+JD023,Backend Developer Intern,Docker,Docker,correct,required,Explicitly stated required skill.
+JD023,Backend Developer Intern,Python,Python,correct,required,Explicitly stated required skill.
+JD023,Backend Developer Intern,PostgreSQL,PostgreSQL,correct,optional,Explicitly stated optional skill.
+JD023,Backend Developer Intern,API,,wrong,,Not in approved skill list.
+JD023,Backend Developer Intern,Communication,,wrong,,Not in approved skill list.
+JD023,Backend Developer Intern,,REST APIs,missing,required,Required skill absent from model tags.
+JD024,Content Writer Intern,WordPress,WordPress,correct,required,Explicitly stated required skill.
+JD024,Content Writer Intern,Copy Editing,Copy Editing,correct,required,Explicitly stated required skill.
+JD024,Content Writer Intern,SEO,SEO,correct,required,Explicitly stated required skill.
+JD025,Marketing Intern,Email Marketing,Email Marketing,correct,required,Explicitly stated required skill.
+JD025,Marketing Intern,Google Analytics,Google Analytics,correct,required,Explicitly stated required skill.
+JD025,Marketing Intern,Canva,Canva,correct,required,Explicitly stated required skill.
+JD025,Marketing Intern,Leadership,,wrong,,Not in approved skill list.
+JD025,Marketing Intern,Kubernetes,Kubernetes,wrong,,Not supported by this job description.
+JD026,UI/UX Design Intern,Design Systems,Design Systems,correct,required,Explicitly stated required skill.
+JD026,UI/UX Design Intern,Wireframing,Wireframing,correct,required,Explicitly stated required skill.
+JD026,UI/UX Design Intern,Figma,Figma,correct,required,Explicitly stated required skill.
+JD026,UI/UX Design Intern,Leadership,,wrong,,Not in approved skill list.
+JD027,Finance Intern,Tally,Tally,correct,required,Explicitly stated required skill.
+JD027,Finance Intern,Financial Modeling,Financial Modelling,correct,required,Explicitly stated required skill.
+JD027,Finance Intern,Problem Solving,,wrong,,Not in approved skill list.
+JD027,Finance Intern,,Accounting,missing,required,Required skill absent from model tags.
+JD027,Finance Intern,,GST,missing,required,Required skill absent from model tags.
+JD028,Machine Learning Intern,Pandas,Pandas,correct,required,Explicitly stated required skill.
+JD028,Machine Learning Intern,Python,Python,correct,optional,Explicitly stated optional skill.
+JD028,Machine Learning Intern,PyTorch,PyTorch,correct,required,Explicitly stated required skill.
+JD028,Machine Learning Intern,,Machine Learning,missing,required,Required skill absent from model tags.
+JD029,Customer Support Intern,Microsoft Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD029,Customer Support Intern,Written English,Written English,correct,required,Explicitly stated required skill.
+JD029,Customer Support Intern,Customer Support,Customer Support,correct,optional,Explicitly stated optional skill.
+JD029,Customer Support Intern,,Zendesk,missing,required,Required skill absent from model tags.
+JD030,HR Intern,Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD030,HR Intern,Recruiting,Recruiting,correct,required,Explicitly stated required skill.
+JD030,HR Intern,HR Operations,HR Operations,correct,required,Explicitly stated required skill.
+JD030,HR Intern,Blockchain,Blockchain,wrong,,Not supported by this job description.
+JD030,HR Intern,Leadership,,wrong,,Not in approved skill list.
+JD031,Data Analyst Intern,Data Cleaning,Data Cleaning,correct,required,Explicitly stated required skill.
+JD031,Data Analyst Intern,Python,Python,correct,required,Explicitly stated required skill.
+JD031,Data Analyst Intern,Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD031,Data Analyst Intern,Statistics,Statistics,correct,required,Explicitly stated required skill.
+JD031,Data Analyst Intern,Communication,,wrong,,Not in approved skill list.
+JD032,Frontend Developer Intern,HTML,HTML,correct,required,Explicitly stated required skill.
+JD032,Frontend Developer Intern,Git,Git,correct,required,Explicitly stated required skill.
+JD032,Frontend Developer Intern,React,React,correct,required,Explicitly stated required skill.
+JD032,Frontend Developer Intern,JavaScript,JavaScript,correct,required,Explicitly stated required skill.
+JD033,Backend Developer Intern,Node.js,Node.js,correct,required,Explicitly stated required skill.
+JD033,Backend Developer Intern,Postgres,PostgreSQL,correct,required,Explicitly stated required skill.
+JD033,Backend Developer Intern,Python,Python,correct,required,Explicitly stated required skill.
+JD033,Backend Developer Intern,Git,Git,correct,required,Explicitly stated required skill.
+JD034,Content Writer Intern,WordPress,WordPress,correct,required,Explicitly stated required skill.
+JD034,Content Writer Intern,Content Writing,Content Writing,correct,required,Explicitly stated required skill.
+JD034,Content Writer Intern,Research,Research,correct,required,Explicitly stated required skill.
+JD034,Content Writer Intern,SEO,SEO,correct,optional,Explicitly stated optional skill.
+JD035,Marketing Intern,Google Analytics,Google Analytics,correct,required,Explicitly stated required skill.
+JD035,Marketing Intern,Canva,Canva,correct,required,Explicitly stated required skill.
+JD035,Marketing Intern,Email Marketing,Email Marketing,correct,required,Explicitly stated required skill.
+JD035,Marketing Intern,Social Media Marketing,Social Media Marketing,correct,optional,Explicitly stated optional skill.
+JD035,Marketing Intern,Copywriting,Copywriting,correct,required,Explicitly stated required skill.
+JD035,Marketing Intern,Blockchain,Blockchain,wrong,,Not supported by this job description.
+JD036,UI/UX Design Intern,Wireframing,Wireframing,correct,required,Explicitly stated required skill.
+JD036,UI/UX Design Intern,Figma,Figma,correct,required,Explicitly stated required skill.
+JD036,UI/UX Design Intern,User Research,User Research,correct,required,Explicitly stated required skill.
+JD037,Finance Intern,Financial Modelling,Financial Modelling,correct,required,Explicitly stated required skill.
+JD037,Finance Intern,Accounting,Accounting,correct,required,Explicitly stated required skill.
+JD037,Finance Intern,Tally,Tally,correct,required,Explicitly stated required skill.
+JD038,Machine Learning Intern,SQL,SQL,correct,required,Explicitly stated required skill.
+JD038,Machine Learning Intern,Python,Python,correct,required,Explicitly stated required skill.
+JD038,Machine Learning Intern,Machine Learning,Machine Learning,correct,optional,Explicitly stated optional skill.
+JD038,Machine Learning Intern,Pandas,Pandas,correct,required,Explicitly stated required skill.
+JD038,Machine Learning Intern,PyTorch,PyTorch,correct,required,Explicitly stated required skill.
+JD038,Machine Learning Intern,Statistics,Statistics,correct,required,Explicitly stated required skill.
+JD039,Customer Support Intern,Zendesk,Zendesk,correct,optional,Explicitly stated optional skill.
+JD039,Customer Support Intern,Written English,Written English,correct,required,Explicitly stated required skill.
+JD039,Customer Support Intern,Microsoft Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD039,Customer Support Intern,Customer Support,Customer Support,correct,required,Explicitly stated required skill.
+JD039,Customer Support Intern,Teamwork,,wrong,,Not in approved skill list.
+JD040,HR Intern,Recruiting,Recruiting,correct,required,Explicitly stated required skill.
+JD040,HR Intern,Microsoft Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD040,HR Intern,Interviewing,Interviewing,correct,required,Explicitly stated required skill.
+JD040,HR Intern,HR Operations,HR Operations,correct,optional,Explicitly stated optional skill.
+JD040,HR Intern,Leadership,,wrong,,Not in approved skill list.
+JD040,HR Intern,SAP,SAP,wrong,,Not supported by this job description.
+JD041,Data Analyst Intern,Data Cleaning,Data Cleaning,correct,required,Explicitly stated required skill.
+JD041,Data Analyst Intern,Microsoft Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD041,Data Analyst Intern,Machine Learning,Machine Learning,wrong,,Not supported by this job description.
+JD041,Data Analyst Intern,,Power BI,missing,required,Required skill absent from model tags.
+JD042,Frontend Developer Intern,JavaScript,JavaScript,correct,required,Explicitly stated required skill.
+JD042,Frontend Developer Intern,Git,Git,correct,required,Explicitly stated required skill.
+JD042,Frontend Developer Intern,React,React,correct,required,Explicitly stated required skill.
+JD043,Backend Developer Intern,Node,Node.js,correct,required,Explicitly stated required skill.
+JD043,Backend Developer Intern,Git,Git,correct,optional,Explicitly stated optional skill.
+JD043,Backend Developer Intern,,PostgreSQL,missing,required,Required skill absent from model tags.
+JD043,Backend Developer Intern,,REST APIs,missing,required,Required skill absent from model tags.
+JD044,Content Writer Intern,Research,Research,correct,optional,Explicitly stated optional skill.
+JD044,Content Writer Intern,Content Writing,Content Writing,correct,required,Explicitly stated required skill.
+JD044,Content Writer Intern,SEO,SEO,correct,required,Explicitly stated required skill.
+JD044,Content Writer Intern,SAP,SAP,wrong,,Not supported by this job description.
+JD044,Content Writer Intern,,Copy Editing,missing,required,Required skill absent from model tags.
+JD045,Marketing Intern,Email Marketing,Email Marketing,correct,required,Explicitly stated required skill.
+JD045,Marketing Intern,Social Media,Social Media Marketing,correct,required,Explicitly stated required skill.
+JD045,Marketing Intern,,Copywriting,missing,required,Required skill absent from model tags.
+JD046,UI/UX Design Intern,Wireframing,Wireframing,correct,optional,Explicitly stated optional skill.
+JD046,UI/UX Design Intern,Prototyping,Prototyping,correct,required,Explicitly stated required skill.
+JD046,UI/UX Design Intern,User Research,User Research,correct,required,Explicitly stated required skill.
+JD046,UI/UX Design Intern,Problem Solving,,wrong,,Not in approved skill list.
+JD046,UI/UX Design Intern,,Design Systems,missing,required,Required skill absent from model tags.
+JD046,UI/UX Design Intern,,Figma,missing,required,Required skill absent from model tags.
+JD047,Finance Intern,Accounting,Accounting,correct,optional,Explicitly stated optional skill.
+JD047,Finance Intern,Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD047,Finance Intern,Tally,Tally,correct,required,Explicitly stated required skill.
+JD047,Finance Intern,GST,GST,correct,required,Explicitly stated required skill.
+JD047,Finance Intern,Financial Modeling,Financial Modelling,correct,required,Explicitly stated required skill.
+JD047,Finance Intern,SAP,SAP,wrong,,Not supported by this job description.
+JD048,Machine Learning Intern,PyTorch,PyTorch,correct,optional,Explicitly stated optional skill.
+JD048,Machine Learning Intern,SQL,SQL,correct,required,Explicitly stated required skill.
+JD048,Machine Learning Intern,Statistics,Statistics,correct,required,Explicitly stated required skill.
+JD048,Machine Learning Intern,Python,Python,correct,required,Explicitly stated required skill.
+JD048,Machine Learning Intern,Pandas,Pandas,correct,required,Explicitly stated required skill.
+JD048,Machine Learning Intern,ML,Machine Learning,correct,required,Explicitly stated required skill.
+JD049,Customer Support Intern,Written English,Written English,correct,required,Explicitly stated required skill.
+JD049,Customer Support Intern,Zendesk,Zendesk,correct,optional,Explicitly stated optional skill.
+JD049,Customer Support Intern,,Customer Support,missing,required,Required skill absent from model tags.
+JD049,Customer Support Intern,,Microsoft Excel,missing,required,Required skill absent from model tags.
+JD050,HR Intern,Interviewing,Interviewing,correct,optional,Explicitly stated optional skill.
+JD050,HR Intern,Excel,Microsoft Excel,correct,required,Explicitly stated required skill.
+JD050,HR Intern,HR Operations,HR Operations,correct,required,Explicitly stated required skill.
+JD050,HR Intern,Recruiting,Recruiting,correct,required,Explicitly stated required skill.
